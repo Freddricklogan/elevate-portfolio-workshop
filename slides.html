@@ -236,6 +236,19 @@
 .slide.accent .hubchip{border-color:#fff;color:#fff}
 .hubchip:hover{background:var(--accent);color:#fff}
 @media (max-width:760px){.hubchip{margin:6px 0 0;white-space:normal}}
+
+/* "Around the world" stat strip (international context, Nov 2026) */
+.globe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 16px;max-width:980px}
+.globe .glbl{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.globe .g{border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+.globe .g b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(22px,min(2.4vw,4vh),34px);line-height:1.05;color:var(--accent)}
+.globe .g span{display:block;margin-top:4px;font-size:clamp(12px,1.05vw,14px);line-height:1.35;color:var(--body)}
+.ink .globe .g b{color:#FF4A4A}.ink .globe .g span{color:#D9D5CC}.ink .globe .glbl{color:#B9B4A9}
+@media (max-height:820px){.globe .g{padding:7px 10px}.globe .g span{font-size:12px}}
+@media (max-width:760px){.globe{grid-template-columns:1fr}}
+.slide:has(.globe) .vs .art{max-height:min(130px,14vh)}.slide:has(.globe) .vs{margin-top:0}
+@media (max-height:940px){.slide:has(.globe) .vs .art{display:none}}
+@media (max-height:820px){.slide:has(.globe) .duo{margin:6px 0 10px}.slide:has(.globe) .duo .box{padding:10px 16px}.slide:has(.globe) .duo svg{display:none}.slide:has(.globe) h2{margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -323,6 +336,7 @@
       <p class="stat" style="font-size:clamp(40px,6vw,88px)">3–6<small>case studies with real evidence is all a strong portfolio needs</small></p>
     </div>
   </div>
+  <div class="globe reveal"><span class="glbl">Around the world · World Economic Forum, Future of Jobs Report 2025</span><div class="g"><b>39%</b><span>of workers' core skills are expected to change by 2030</span></div><div class="g"><b>170M</b><span>new jobs by 2030, against 92M displaced: a net 78M</span></div><div class="g"><b>#1</b><span>fastest-growing skill: AI and big data, then networks and cybersecurity</span></div></div>
   <div class="ask reveal">Ask the room</div>
   <p class="lead reveal">"Detail-oriented" is a claim. Name one thing you have made that proves it.</p>
 </section>
@@ -522,7 +536,7 @@ const NOTES = [
  "Open on the idea, not the agenda. Proof beats promises is the whole workshop in three words. Then straight into the audit.",
  "Have them search on phones. 60 seconds, then two or three shout-outs. Tap the tally buttons as hands go up so the room sees the split.",
  "Roadmap in 30 seconds. One idea, one project, one page. Tell them the 0:33 activity needs a project in mind now.",
- "The 7.4-second figure is from the Ladders 2018 eye-tracking study. A portfolio is where a recruiter goes when they want more than seven seconds. Ask for a 'detail-oriented' proof; take two answers.",
+ "The 7.4-second figure is from the Ladders 2018 eye-tracking study. A portfolio is where a recruiter goes when they want more than seven seconds. The world strip is from the World Economic Forum's Future of Jobs Report 2025: 39% of core skills change by 2030, so proof of current skills matters more than a list of past titles. Ask for a 'detail-oriented' proof; take two answers.",
  "Two minutes of silent drafting on the handout. Then one volunteer reads theirs; type it into the builder so the room sees the formula work.",
  "Take a project from the room and build the CAR out loud on the next slide. Push for a number in the Result every time.",
  "Click the tab for the majors in the room. Point out that every Result has a number.",
