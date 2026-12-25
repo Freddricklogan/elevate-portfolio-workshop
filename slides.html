@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/viz.css">
 <style>
   html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--body)}
   .deck{position:relative;height:100vh;width:100vw}
@@ -341,6 +342,15 @@
   <p class="lead reveal">"Detail-oriented" is a claim. Name one thing you have made that proves it.</p>
 </section>
 
+
+<!-- 4b Data story -->
+<section class="slide vz-slide">
+  <div class="eyebrow reveal">0:06 · By the numbers</div>
+  <h2 class="reveal">Skills are changing fast. A portfolio proves you kept up.</h2>
+  <div class="vz reveal" data-viz="skills"></div>
+  <p class="vzfoot reveal"><b>How to read:</b> tap a rising skill to see the evidence that proves it; switch to “Jobs to 2030” for the job flows. <b>Source:</b> World Economic Forum, <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">Future of Jobs Report 2025</a> (January 2025): skills listed in the order WEF gives them; 39% of core skills expected to change by 2030 (44% in 2023; 35% in the 2016 report); 170M jobs created and 92M displaced; 50% of workers completed training in 2025 (41% in 2023). The portfolio-proof suggestions are Career Services guidance, not WEF data.</p>
+</section>
+
 <!-- 5 About Me builder -->
 <section class="slide">
   <div class="eyebrow reveal">0:10 · The raw material</div>
@@ -531,12 +541,14 @@
 
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/viz.js"></script>
 <script>
 const NOTES = [
  "Open on the idea, not the agenda. Proof beats promises is the whole workshop in three words. Then straight into the audit.",
  "Have them search on phones. 60 seconds, then two or three shout-outs. Tap the tally buttons as hands go up so the room sees the split.",
  "Roadmap in 30 seconds. One idea, one project, one page. Tell them the 0:33 activity needs a project in mind now.",
  "The 7.4-second figure is from the Ladders 2018 eye-tracking study. A portfolio is where a recruiter goes when they want more than seven seconds. The world strip is from the World Economic Forum's Future of Jobs Report 2025: 39% of core skills change by 2030, so proof of current skills matters more than a list of past titles. Ask for a 'detail-oriented' proof; take two answers.",
+ "Ninety seconds. Tap AI and big data, then Resilience, then one that fits a major in the room, and read the proof line: every skill on WEF's list can be shown with one case study. Point at the small line: 39% of core skills are expected to change by 2030. Then flip to Jobs to 2030: 170 million created, 92 million displaced, net 78 million. The new jobs go to people who can show the new skills.",
  "Two minutes of silent drafting on the handout. Then one volunteer reads theirs; type it into the builder so the room sees the formula work.",
  "Take a project from the room and build the CAR out loud on the next slide. Push for a number in the Result every time.",
  "Click the tab for the majors in the room. Point out that every Result has a number.",
